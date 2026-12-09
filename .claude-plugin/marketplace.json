@@ -1,0 +1,3 @@
+{ "name": "pi-spike-marketplace", "version": "1.0.0", "description": "Test marketplace for the pi-durable compatibility spike (no real code).",
+  "owner": { "name": "pi-spike", "email": "kamalesh.s@razorpay.com" },
+  "plugins": [ { "name": "spike-guard", "source": "./plugins/spike-guard", "description": "Test plugin: a deny hook, a post hook, a skill, an agent, a command and an MCP server." } ] }

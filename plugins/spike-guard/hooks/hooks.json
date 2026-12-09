@@ -1,0 +1,4 @@
+{ "hooks": {
+  "PreToolUse": [ { "matcher": "Bash", "hooks": [ { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/deny-rm.sh\"" } ] } ],
+  "PostToolUse": [ { "matcher": "Bash", "hooks": [ { "type": "command", "command": "echo post-hook-fired >> \"${CLAUDE_PROJECT_DIR:-.}/.spike-guard-post.log\"" } ] } ]
+} }
